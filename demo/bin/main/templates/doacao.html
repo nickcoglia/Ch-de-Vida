@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title th:text="${title}">Chá de Vida - Doação</title>
+
+	<!-- Google Fonts -->
+	<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;500;700&family=Cookie&display=swap"
+		rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Libertinus+Serif+Display&display=swap" rel="stylesheet">
+
+	<!-- CSS externo -->
+	<link rel="stylesheet" th:href="@{/css/style.css}" href="/css/style.css">
+</head>
+
+<body>
+	<header class="header">
+		<img src="/images/menu.svg" alt="menu" class="menu-icon" onclick="toggleMenu()">
+
+		<!-- NAVBAR NORMAL (para desktop) -->
+		<nav class="nav-links">
+			<ul>
+				<li><a href="/">Home</a></li>
+				<li><a href="/doacao">Doações</a></li>
+				<li><a href="/galeria">Galeria</a></li>
+			</ul>
+		</nav>
+	</header>
+
+	<!-- MENU LATERAL MOBILE -->
+	<div id="sideMenu" class="side-menu">
+		<div class="menu-header">Menu</div>
+		<ul>
+			<li><a href="/">Home</a></li>
+			<li><a href="/doacao">Doações</a></li>
+			<li><a href="/galeria">Galeria</a></li>
+			<li><a href="/contato">Contato</a></li>
+		</ul>
+		<button class="btn-close" onclick="toggleMenu()">Fechar</button>
+	</div>
+
+	<main class="container">
+		<img src="/images/logo.png" alt="logo" class="logo">
+
+		<h1 class="title">Ajude a nossa causa!</h1>
+
+		<p class="description">
+			Se você chegou até aqui e confia no nosso projeto, acredita em nosso propósito e deseja contribuir para que
+			mais pessoas tenham acesso a informações confiáveis, considere fazer uma doação. Use o QR Code abaixo ou
+			copie a nossa chave e faça uma doação. Sua ajuda faz a diferença!
+		</p>
+
+		<!-- QR Code -->
+		<img src="/images/qrcode.png" alt="QR Code para doação" style="width:220px; margin:20px auto; display:block;">
+
+		<p class="description">
+			<strong>Conta:</strong> Nome que aparece <br>
+			ou doe através da chave PIX:
+		</p>
+
+		<!-- Caixa de cópia -->
+		<div class="copy-box" onclick="copyPix()">
+			📋 chavepix@cha-de-vida.org
+			<span>(Copiar)</span>
+		</div>
+
+		<br>
+		<br>
+		<!-- Botão Conheça a ONG -->
+		<a href="/galeria" class="btn-ong">Conheça a ONG</a>
+	</main>
+
+	<script>
+		function toggleMenu() {
+			const menu = document.getElementById("sideMenu");
+			menu.classList.toggle("open");
+		}
+
+		function copyPix() {
+			const pixKey = "chavepix@cha-de-vida.org";
+			navigator.clipboard.writeText(pixKey).then(() => {
+				alert("Chave PIX copiada: " + pixKey);
+			});
+		}
+	</script>
+</body>
+
+</html>

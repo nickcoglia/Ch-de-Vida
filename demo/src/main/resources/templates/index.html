@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Chá de Vida</title>
+
+	<!-- Google Fonts -->
+	<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;500;700&family=Cookie&display=swap"
+		rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Libertinus+Serif+Display&display=swap" rel="stylesheet">
+
+	<!-- CSS externo -->
+	<link rel="stylesheet" th:href="@{/css/style.css}" href="/css/style.css">
+</head>
+
+<body>
+	<header class="header">
+		<img src="/images/menu.svg" alt="menu" class="menu-icon" onclick="toggleMenu()">
+
+		<!-- NAVBAR NORMAL (para desktop) -->
+		<nav class="nav-links">
+			<ul>
+				<li><a href="/">Home</a></li>
+				<li><a href="/doacao">Doações</a></li>
+				<li><a href="/galeria">Galeria</a></li>
+			</ul>
+		</nav>
+	</header>
+	<!-- MENU LATERAL MOBILE -->
+	<div id="sideMenu" class="side-menu">
+		<div class="menu-header">Menu</div>
+		<ul>
+			<li><a href="/">Home</a></li>
+			<li><a href="/doacao">Doações</a></li>
+			<li><a href="/galeria">Galeria</a></li>
+			<li><a href="/contato">Contato</a></li>
+		</ul>
+		<button class="btn-close" onclick="toggleMenu()">Fechar</button>
+	</div>
+
+	<main class="container">
+		<img src="/images/logo.png" alt="logo" class="logo">
+		<h1 class="title">Chá de Vida</h1>
+
+		<p class="description">
+			O site Chá de vida foi criado com um propósito: oferecer informações confiáveis, acessíveis sobre o câncer
+			em suas diferentes formas.
+			Somos uma ONG dedicada a apoiar mulheres e o nosso objetivo é trazer conteúdos que esclareçam dúvidas,
+			descomplicar termos que podem
+			parecer assustadores, mas que, na prática, podem ser bem mais simples do que parecem e ajudar a enfrentar
+			esse tema com mais confiança
+			e menos medo. Aqui você encontrará explicações acessíveis sobre termos e exames, a importância de cada
+			exame, para que ele serve,
+			conteúdos educativos e materiais para combater fake news.
+		</p>
+
+		<a class="cta" href="/contato">Quer tirar suas dúvidas?<br> <span class="cta">Clique aqui.</span></a>
+	</main>
+	<script>
+		function toggleMenu() {
+			const menu = document.getElementById("sideMenu");
+			menu.classList.toggle("open");
+		}
+	</script>
+
+
+</body>
+
+</html>

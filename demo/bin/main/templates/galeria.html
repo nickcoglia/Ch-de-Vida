@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Galeria - Chá de Vida</title>
+	<!-- Google Fonts -->
+	<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;500;700&family=Cookie&display=swap"
+		rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Libertinus+Serif+Display&display=swap" rel="stylesheet">
+
+	<!-- CSS externo -->
+	<link rel="stylesheet" th:href="@{/css/style.css}" href="/css/style.css">
+	<link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+	<header class="header">
+		<img src="/images/menu.svg" alt="menu" class="menu-icon" onclick="toggleMenu()">
+
+		<!-- NAVBAR NORMAL (para desktop) -->
+		<nav class="nav-links">
+			<ul>
+				<li><a href="/">Home</a></li>
+				<li><a href="/doacao">Doações</a></li>
+				<li><a href="/galeria">Galeria</a></li>
+			</ul>
+		</nav>
+	</header>
+	<!-- MENU LATERAL MOBILE -->
+	<div id="sideMenu" class="side-menu">
+		<div class="menu-header">Menu</div>
+		<ul>
+			<li><a href="/">Home</a></li>
+			<li><a href="/doacao">Doações</a></li>
+			<li><a href="/galeria">Galeria</a></li>
+			<li><a href="/contato">Contato</a></li>
+		</ul>
+		<button class="btn-close" onclick="toggleMenu()">Fechar</button>
+	</div>
+
+
+	<!-- CONTEÚDO PRINCIPAL -->
+	<main class="container">
+		<img src="/images/logo.png" alt="Logo Chá de Vida" class="logo">
+
+		<h2 class="section-title">Nossa História:</h2>
+		<p class="description"> A ONG Chá de Vida nasceu em 2014 a partir da vivência de sua fundadora, que, como
+			paciente, enfrentou de perto as dificuldades de lidar com o câncer e, principalmente, com a falta de
+			informações corretas e acessíveis. Em meio a sua jornada ela se deparou com inúmeras informações
+			distorcidas, que em vez de acolher, muitas vezes gerava medo, angústia e desespero. Foi desta necessidade de
+			acolher e informar que nasceu o Chá de Vida: um espaço de apoio, “traduzindo” exames, e principalmente
+			trazendo acolhimento e esperança. Desde então a ONG tem atuado no cuidado de mulheres (se quiser inserir a
+			quantidade) que enfrentam o câncer, oferecendo informações confiáveis, rodas de conversa, oficinas que
+			fortalecem a autoestima e bem-estar, apoio com medicamentos, suplementos, alimentação tudo que é essencial
+			nessa jornada desafiadora.
+			Mais que uma ONG, o Chá de Vida é uma rede de apoio, construída por pessoas que acreditam que ninguém deve
+			enfrentar o câncer sozinha.</p>
+
+		<h2 class="section-title">Projetos:</h2>
+		<p class="description"> Em nossa ONG desenvolvemos uma oficina de perucas, de cabelos naturais, onde as mulheres
+			que já passaram por tratamento possam criar perucas para aquelas que estão iniciando o tratamento. </p>
+
+		<!-- Galeria Projetos -->
+		<div class="gallery">
+			<div class="gallery-item"><img src="/images/1.png" alt="Oficina de Perucas"></div>
+			<div class="gallery-item"><img src="/images/2.png" alt="Peruca feita"></div>
+			<div class="gallery-item"><img src="/images/3.png" alt="Foto de pessoa com lenço"></div>
+		</div>
+
+		<h2 class="section-title">Eventos:</h2>
+		<p class="description">Texto contando sobre os eventos feitos pela ONG</p>
+
+		<!-- Galeria Eventos -->
+		<div class="gallery">
+			<div class="gallery-item"><img src="/images/4.png" alt="Oficina de Perucas"></div>
+			<div class="gallery-item"><img src="/images/5.png" alt="Oficina de Perucas"></div>
+			<div class="gallery-item"><img src="/images/6.png" alt="Oficina de Perucas"></div>
+		</div>
+
+		<!-- Botões fixos -->
+		<div class="fixed-buttons">
+			<a href="/" class="btn-home">Home</a>
+		</div>
+	</main>
+
+	<script>
+		function toggleMenu() {
+			const menu = document.getElementById("sideMenu");
+			menu.classList.toggle("open");
+		}
+	</script>
+
+</body>
+
+</html>
